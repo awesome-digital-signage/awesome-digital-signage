@@ -18,6 +18,7 @@ A curated list of resources and technologies for the digital signage ecosystem.
 ## Digital Signage Tools & Resources
 
 - [IMD Signage Viewing Distance Calculator](https://imdsignage.com/tools/viewing-distance/) - A free online calculator that estimates capital-letter height based on viewing distance and compares results using two digital signage planning assumptions
+- [VixWall LED Video Wall Calculator](https://vixwall.com/calculator) - Free, no-login browser calculator for digital signage and AV integrators to size modular indoor LED video wall cabinet matrices (600x337.5, 640x480, and 960x480 mm), native pixel resolution, PF 0.90 circuit amps, NovaStar processor tiers, and client-side BOM PDF exports.
 
 ## Contributing
 
